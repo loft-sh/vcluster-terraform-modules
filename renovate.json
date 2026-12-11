@@ -18,6 +18,11 @@
       "matchManagers": ["terraform"],
       "matchDepTypes": ["provider"],
       "groupName": "terraform-providers"
+    },
+    {
+      "description": "Temporary: pause HashiCorp updates until the December 2026 release key theft is cleared. Matches the self-hosted runner's rule in loft-sh/ops-dependency-updater; remove both together.",
+      "matchPackageNames": ["hashicorp/**"],
+      "enabled": false
     }
   ],
   "customManagers": [
